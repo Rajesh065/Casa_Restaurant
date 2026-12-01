@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the full menu at Casa Bella – antipasti, pasta, pizza, main courses, desserts and wines.">
+  <title>Menu | Casa Bella</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <a href="index.html" class="logo">Casa <span>Bella</span></a>
+        
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="menu.html" class="active">Menu</a>
+          <a href="about.html">About</a>
+          <a href="reservations.html">Reservations</a>
+          <a href="contact.html">Contact</a>
+          <a href="reservations.html" class="btn btn-primary btn-sm nav-cta">Book a Table</a>
+        </div>
+
+        <button class="hamburger" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+
+    <div class="mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="about.html">About</a>
+      <a href="reservations.html">Reservations</a>
+      <a href="contact.html">Contact</a>
+      <a href="reservations.html" class="btn btn-primary" style="margin-top: 0.5rem;">Book a Table</a>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Our Menu</h1>
+      <p>Seasonal ingredients, traditional recipes, and a touch of modern creativity. All pasta is made fresh daily in our kitchen.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <!-- Filters -->
+      <div class="menu-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="antipasti">Antipasti</button>
+        <button class="filter-btn" data-filter="pasta">Pasta</button>
+        <button class="filter-btn" data-filter="pizza">Pizza</button>
+        <button class="filter-btn" data-filter="mains">Main Courses</button>
+        <button class="filter-btn" data-filter="desserts">Desserts</button>
+        <button class="filter-btn" data-filter="drinks">Drinks</button>
+      </div>
+
+      <!-- Antipasti -->
+      <div class="menu-category" data-category="antipasti">
+        <h2>🥗 Antipasti</h2>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h3>Bruschetta al Pomodoro <span class="badge-veg">VEG</span></h3>
+              <p>Toasted sourdough, marinated cherry tomatoes, garlic, fresh basil, extra virgin olive oil</p>
+            </div>
+            <div class="menu-item-price">$12</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h3>Burrata con Prosciutto</h3>
+              <p>Creamy burrata, San Daniele prosciutto, arugula, aged balsamic reduction</p>
+            </div>
+            <div class="menu-item-price">$18</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h3>Calamari Fritti</h3>
+              <p>Crispy fried calamari, lemon aioli, spicy marinara sauce</p>
+            </div>
+            <div class="menu-item-price">$16</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h3>Carpaccio di Manzo</h3>
+              <p>Thinly sliced raw beef, arugula, shaved Parmigiano, lemon, capers, olive oil</p>
+            </div>
+            <div class="menu-item-price">$19</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pasta -->
+      <div class="menu-category" data-category="pasta">
+        <h2>🍝 Pasta</h2>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h3>Tagliatelle al Tartufo <span class="badge-chef">CHEF</span></h3>
+              <p>Fresh egg pasta, black truffle cream, wild mushrooms, Parmigiano Reggiano</p>
+            </div>
+            <div class="menu-item-price">$28</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h3>Spaghetti Carbonara</h3>
+              <p>Guanciale, egg yolk, Pecorino Romano, black pepper – the Roman classic</p>
+            </div>
+            <div class="menu-item-price">$22</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h3>Pappardelle al Ragù</h3>
+              <p>Wide ribbon pasta with slow-cooked beef and pork ragù, 6-hour simmer</p>
+            </div>
+            <div class="menu-item-price">$24</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h3>Linguine alle Vongole <span class="badge-spicy">SPICY</span></h3>
+              <p>Fresh clams, garlic, white wine, chili, parsley, extra virgin olive oil</p>
+            </div>
+            <div class="menu-item-price">$26</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h3>Gnocchi al Pesto <span class="badge-veg">VEG</span></h3>
+              <p>Potato gnocchi, basil pesto, toasted pine nuts, aged Parmesan</p>
+            </div>
+            <div class="menu-item-price">$20</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pizza -->
+      <div class="menu-category" data-category="pizza">
+        <h2>🍕 Pizza (Wood-Fired)</h2>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h3>Margherita Classica <span class="badge-veg">VEG</span></h3>
+              <p>San Marzano tomatoes, mozzarella di bufala, fresh basil, olive oil</p>
+            </div>
+            <div class="menu-item-price">$18</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h3>Diavola <span class="badge-spicy">SPICY</span></h3>
+              <p>Tomato, mozzarella, spicy salami, chili oil, oregano</p>
+            </div>
+            <div class="menu-item-price">$21</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h3>Quattro Formaggi <span class="badge-veg">VEG</span></h3>
+              <p>Mozzarella, Gorgonzola, Fontina, Parmigiano, honey drizzle</p>
+            </div>
+            <div class="menu-item-price">$22</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h3>Prosciutto e Rucola</h3>
+              <p>Tomato, mozzarella, San Daniele prosciutto, fresh arugula, shaved Parmesan</p>
+            </div>
+            <div class="menu-item-price">$24</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mains -->
+      <div class="menu-category" data-category="mains">
+        <h2>🥩 Main Courses</h2>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h3>Osso Buco alla Milanese <span class="badge-chef">CHEF</span></h3>
+              <p>Slow-braised veal shank, saffron risotto, gremolata</p>
+            </div>
+            <div class="menu-item-price">$42</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h3>Branzino al Forno</h3>
+              <p>Whole Mediterranean sea bass, roasted vegetables, lemon, herbs</p>
+            </div>
+            <div class="menu-item-price">$36</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h3>Pollo alla Parmigiana</h3>
+              <p>Breaded chicken breast, San Marzano sauce, melted mozzarella, spaghetti</p>
+            </div>
+            <div class="menu-item-price">$28</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h3>Bistecca alla Fiorentina</h3>
+              <p>Grilled T-bone steak (for two), rosemary, sea salt, extra virgin olive oil – market price</p>
+            </div>
+            <div class="menu-item-price">MP</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Desserts -->
+      <div class="menu-category" data-category="desserts">
+        <h2>🍮 Desserts</h2>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h3>Tiramisù Classico</h3>
+              <p>Espresso-soaked ladyfingers, mascarpone cream, cocoa – our signature</p>
+            </div>
+            <div class="menu-item-price">$12</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h3>Panna Cotta ai Frutti di Bosco</h3>
+              <p>Vanilla panna cotta, mixed berry compote, fresh mint</p>
+            </div>
+            <div class="menu-item-price">$11</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h3>Cannoli Siciliani</h3>
+              <p>Crispy shells filled with sweet ricotta, candied orange, pistachio</p>
+            </div>
+            <div class="menu-item-price">$10</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h3>Gelato Artigianale</h3>
+              <p>Three scoops of house-made gelato – ask for today’s flavors</p>
+            </div>
+            <div class="menu-item-price">$9</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Drinks -->
+      <div class="menu-category" data-category="drinks">
+        <h2>🍷 Drinks & Wine</h2>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h3>House Red / White (Glass)</h3>
+              <p>Carefully selected Italian wines by the glass</p>
+            </div>
+            <div class="menu-item-price">$11</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h3>Negroni</h3>
+              <p>Gin, Campari, sweet vermouth, orange twist</p>
+            </div>
+            <div class="menu-item-price">$14</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h3>Aperol Spritz</h3>
+              <p>Aperol, Prosecco, soda, orange slice</p>
+            </div>
+            <div class="menu-item-price">$13</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h3>Espresso / Cappuccino</h3>
+              <p>Italian roast, perfectly extracted</p>
+            </div>
+            <div class="menu-item-price">$4 / $5</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <h3>San Pellegrino / Acqua Panna</h3>
+              <p>Sparkling or still mineral water (750ml)</p>
+            </div>
+            <div class="menu-item-price">$6</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-2">
+        <p style="color: var(--text-light); margin-bottom: 1.5rem;">Prices are subject to change. Please inform us of any allergies.</p>
+        <a href="reservations.html" class="btn btn-primary">Reserve a Table</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Casa <span>Bella</span></a>
+          <p>Authentic Italian cuisine prepared with passion and the finest ingredients.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+          </div>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About Us</a>
+            <a href="reservations.html">Reservations</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4>Hours</h4>
+          <div class="footer-links">
+            <p>Mon – Thu: 11:30 – 22:00</p>
+            <p>Fri – Sat: 11:30 – 23:00</p>
+            <p>Sunday: 12:00 – 21:00</p>
+          </div>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>📍 128 Olive Street, Downtown</p>
+          <p>📞 +1 (555) 234-5678</p>
+          <p>✉️ hello@casabella.example</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Casa Bella Restaurant. All rights reserved.</p>
+        <p>Crafted with passion for great food.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

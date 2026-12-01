@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reserve a table at Casa Bella. Book online for an unforgettable Italian dining experience.">
+  <title>Reservations | Casa Bella</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <a href="index.html" class="logo">Casa <span>Bella</span></a>
+        
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="about.html">About</a>
+          <a href="reservations.html" class="active">Reservations</a>
+          <a href="contact.html">Contact</a>
+          <a href="reservations.html" class="btn btn-primary btn-sm nav-cta">Book a Table</a>
+        </div>
+
+        <button class="hamburger" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+
+    <div class="mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="reservations.html" class="active">Reservations</a>
+      <a href="contact.html">Contact</a>
+      <a href="reservations.html" class="btn btn-primary" style="margin-top: 0.5rem;">Book a Table</a>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Reserve a Table</h1>
+      <p>We look forward to welcoming you. Book online in just a few moments.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="reservation-layout">
+        <!-- Info side -->
+        <div class="reservation-info">
+          <h2>Dining with Us</h2>
+          <div class="gold-line" style="margin-left: 0;"></div>
+          <p>Whether it’s an intimate dinner for two or a celebration with friends, our team will make sure your evening is special.</p>
+
+          <ul class="info-list">
+            <li>
+              <div class="icon">🕐</div>
+              <div>
+                <strong>Opening Hours</strong><br>
+                Monday – Thursday: 11:30 – 22:00<br>
+                Friday – Saturday: 11:30 – 23:00<br>
+                Sunday: 12:00 – 21:00
+              </div>
+            </li>
+            <li>
+              <div class="icon">👥</div>
+              <div>
+                <strong>Group Bookings</strong><br>
+                Parties of 8 or more? Please call us directly so we can arrange the perfect setup.
+              </div>
+            </li>
+            <li>
+              <div class="icon">🎉</div>
+              <div>
+                <strong>Special Occasions</strong><br>
+                Let us know if you’re celebrating – we’ll do our best to make it memorable.
+              </div>
+            </li>
+            <li>
+              <div class="icon">📞</div>
+              <div>
+                <strong>Need Help?</strong><br>
+                Call us at +1 (555) 234-5678 or email hello@casabella.example
+              </div>
+            </li>
+          </ul>
+
+          <table class="hours-table">
+            <tr>
+              <td>Lunch service</td>
+              <td>11:30 – 15:00</td>
+            </tr>
+            <tr>
+              <td>Dinner service</td>
+              <td>17:30 – close</td>
+            </tr>
+            <tr>
+              <td>Last seating</td>
+              <td>1 hour before close</td>
+            </tr>
+          </table>
+        </div>
+
+        <!-- Form side -->
+        <div>
+          <form id="reservationForm" class="reservation-form" novalidate>
+            <h3 style="margin-bottom: 1.5rem; font-family: var(--font-heading);">Book Your Table</h3>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" required placeholder="Your full name">
+                <div class="form-error">Please enter your name</div>
+              </div>
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required placeholder="you@example.com">
+                <div class="form-error">Please enter a valid email</div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone *</label>
+                <input type="tel" id="phone" name="phone" required placeholder="+1 (555) 000-0000">
+                <div class="form-error">Please enter a valid phone number</div>
+              </div>
+              <div class="form-group">
+                <label for="guests">Number of Guests *</label>
+                <select id="guests" name="guests" required>
+                  <option value="">Select</option>
+                  <option value="1">1 Guest</option>
+                  <option value="2">2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5">5 Guests</option>
+                  <option value="6">6 Guests</option>
+                  <option value="7">7 Guests</option>
+                  <option value="8">8 Guests</option>
+                </select>
+                <div class="form-error">Please select number of guests</div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="date">Date *</label>
+                <input type="date" id="date" name="date" required>
+                <div class="form-error">Please select a future date</div>
+              </div>
+              <div class="form-group">
+                <label for="time">Preferred Time *</label>
+                <select id="time" name="time" required>
+                  <option value="">Select time</option>
+                  <option value="11:30">11:30</option>
+                  <option value="12:00">12:00</option>
+                  <option value="12:30">12:30</option>
+                  <option value="13:00">13:00</option>
+                  <option value="13:30">13:30</option>
+                  <option value="17:30">17:30</option>
+                  <option value="18:00">18:00</option>
+                  <option value="18:30">18:30</option>
+                  <option value="19:00">19:00</option>
+                  <option value="19:30">19:30</option>
+                  <option value="20:00">20:00</option>
+                  <option value="20:30">20:30</option>
+                  <option value="21:00">21:00</option>
+                </select>
+                <div class="form-error">Please select a time</div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="notes">Special Requests (optional)</label>
+              <textarea id="notes" name="notes" rows="3" placeholder="Allergies, celebrations, seating preferences..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem;">Confirm Reservation</button>
+            <p style="font-size: 0.85rem; color: var(--text-light); margin-top: 1rem; text-align: center;">
+              You will receive a confirmation email shortly after booking.
+            </p>
+          </form>
+
+          <!-- Success message (hidden by default) -->
+          <div id="formSuccess" class="form-success reservation-form">
+            <div class="icon">✅</div>
+            <h3>Reservation Received!</h3>
+            <p>Thank you for booking with Casa Bella. We’ve sent a confirmation to your email. We can’t wait to welcome you!</p>
+            <a href="index.html" class="btn btn-primary" style="margin-top: 1.5rem;">Back to Home</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Casa <span>Bella</span></a>
+          <p>Authentic Italian cuisine prepared with passion and the finest ingredients.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+          </div>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About Us</a>
+            <a href="reservations.html">Reservations</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4>Hours</h4>
+          <div class="footer-links">
+            <p>Mon – Thu: 11:30 – 22:00</p>
+            <p>Fri – Sat: 11:30 – 23:00</p>
+            <p>Sunday: 12:00 – 21:00</p>
+          </div>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>📍 128 Olive Street, Downtown</p>
+          <p>📞 +1 (555) 234-5678</p>
+          <p>✉️ hello@casabella.example</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Casa Bella Restaurant. All rights reserved.</p>
+        <p>Crafted with passion for great food.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
